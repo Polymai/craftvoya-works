@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Craftvoya Works</title>
+    <meta name="description" content="AI-native business OS for modern contractor teams.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/landing.css">
+    <link rel="stylesheet" href="css/app-shell.css">
+    <link rel="stylesheet" href="css/modules.css">
+    <script src="data/googleConfig.js"></script>
+    <script src="data/stripeConfig.js"></script>
+    <script src="data/supabaseConfig.js"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  </head>
+  <body>
+    <div id="app" class="app-root">
+      <main class="boot-screen" aria-live="polite">
+        <div class="brand-wordmark" aria-label="Craftvoya Works">
+          <span class="brand-wordmark__craft">Craftvoya</span>
+          <span class="brand-wordmark__works">Works</span>
+        </div>
+        <p>Opening the workspace...</p>
+      </main>
+    </div>
+    <div id="modal-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
